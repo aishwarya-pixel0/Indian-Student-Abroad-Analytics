@@ -3,6 +3,10 @@
 ## Live Dashboard
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://indian-student-abroad-analytics.streamlit.app/)
 
+
+## Tableau Dashboard
+
+[View Interactive Tableau Dashboard](https://public.tableau.com/views/IndianStudentsAbroadTrendsDestinationsandInsights/IndianStudentMigrationAnalytics)
 ## Project Overview
 - A Streamlit dashboard which showcases the Indian student outflow trend across various countries in the span of 5 years, (2018 - 2022).
 
